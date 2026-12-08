@@ -1,0 +1,1 @@
+image_speed = sprite.image_speed

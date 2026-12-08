@@ -16,7 +16,7 @@
   ],
   "gridX":0,
   "gridY":0,
-  "height":32,
+  "height":33,
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"77dced6a-ceb4-496e-bb13-f37e3fbb6821","blendMode":0,"displayName":"default","isLocked":false,"name":"77dced6a-ceb4-496e-bb13-f37e3fbb6821","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":32,
+  "width":33,
 }

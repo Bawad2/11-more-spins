@@ -1,0 +1,1 @@
+obj_wheelStopper.Touched = 0;
