@@ -13,6 +13,7 @@
     {"$GMFolder":"","%Name":"objects","folderPath":"folders/objects.yy","name":"objects","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"UI","folderPath":"folders/objects/UI.yy","name":"UI","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"General","folderPath":"folders/objects/UI/General.yy","name":"General","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Shop","folderPath":"folders/objects/UI/Shop.yy","name":"Shop","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"rooms","folderPath":"folders/rooms.yy","name":"rooms","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Scripts","folderPath":"folders/Scripts.yy","name":"Scripts","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"sprites","folderPath":"folders/sprites.yy","name":"sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -29,8 +30,9 @@
   },
   "name":"11 more spins",
   "resources":[
-    {"id":{"name":"pnt_Pixel","path":"fonts/pnt_Pixel/pnt_Pixel.yy",},},
+    {"id":{"name":"fnt_Pixel","path":"fonts/fnt_Pixel/fnt_Pixel.yy",},},
     {"id":{"name":"obj_Button","path":"objects/obj_Button/obj_Button.yy",},},
+    {"id":{"name":"obj_DynamicText","path":"objects/obj_DynamicText/obj_DynamicText.yy",},},
     {"id":{"name":"obj_spinCounter","path":"objects/obj_spinCounter/obj_spinCounter.yy",},},
     {"id":{"name":"obj_SplashedText","path":"objects/obj_SplashedText/obj_SplashedText.yy",},},
     {"id":{"name":"obj_Wheel","path":"objects/obj_Wheel/obj_Wheel.yy",},},

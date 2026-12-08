@@ -7,7 +7,7 @@ if spunThisFrame
  //Spawn the text
 
 
- if global.Spins < 11 { global.Spins += 1} 
+ if global.Spins < 11 { global.Spins += 1*global.SpinMult; global.SpunSoFar += 1*global.SpinMult  } 
  else 
  { 
 	 global.Spins = 0; 

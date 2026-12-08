@@ -2,11 +2,24 @@
   "$GMRoomUI":"",
   "%Name":"RoomUI",
   "children":[
-    {"$GMRUILayer":"v1","%Name":"Shop","alignItems":1,"children":[
-        {"$GMRFlexPanel":"","%Name":"Shop","alignItems":2,"children":[
-            {"$GMRSpriteGraphic":"v1","%Name":"graphic_29506A29","animationSpeed":1.0,"colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps","stretchHeight":true,"stretchWidth":true,},"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_29506A29","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"spr_Panel","path":"sprites/spr_Panel/spr_Panel.yy",},"x":0.0,"y":0.0,},
-          ],"flexDirection":0,"height":{"unit":3,"value":64.0,},"justifyContent":1,"name":"Shop","nodeColour":4289939698,"positionLeft":{"unit":2,"value":5.0,},"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":2,"value":30.0,},},
-      ],"flexDirection":0,"gridX":32,"gridY":32,"justifyContent":1,"name":"Shop","nodeColour":4282970754,"resourceType":"GMRUILayer","resourceVersion":"2.0",},
+    {"$GMRUIFolder":"","%Name":"Shop","children":[
+        {"$GMRUILayer":"v1","%Name":"ShopButtons","alignItems":2,"children":[
+            {"$GMRFlexPanel":"","%Name":"FlexPanel_1","alignItems":2,"children":[
+                {"$GMRInstance":"v4","%Name":"inst_414FAE4B","colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_414FAE4B","objectId":{"name":"obj_Button","path":"objects/obj_Button/obj_Button.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":0.0,},
+              ],"flexDirection":0,"height":{"unit":3,"value":32.0,},"justifyContent":1,"name":"FlexPanel_1","nodeColour":4293085426,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":3,"value":32.0,},},
+          ],"flexDirection":0,"gridX":32,"gridY":32,"justifyContent":1,"name":"ShopButtons","nodeColour":4294082632,"resourceType":"GMRUILayer","resourceVersion":"2.0",},
+        {"$GMRUILayer":"v1","%Name":"Shop","alignItems":1,"children":[
+            {"$GMRFlexPanel":"","%Name":"Shop","alignItems":2,"children":[
+                {"$GMRFlexPanel":"","%Name":"TEXTshop","alignItems":2,"children":[
+                    {"$GMRTextItem":"v3","%Name":"text_67C860A3","alignment":0,"charSpacing":0.0,"colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"fontId":{"name":"fnt_Pixel","path":"fonts/fnt_Pixel/fnt_Pixel.yy",},"frameH":0.0,"frameW":0.0,"frozen":false,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"lineSpacing":0.0,"name":"text_67C860A3","paragraphSpacing":0.0,"resourceType":"GMRTextItem","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"text":"SHOP","wrap":false,"x":0.0,"y":0.0,},
+                  ],"flexDirection":0,"height":{"unit":3,"value":16.0,},"justifyContent":1,"name":"TEXTshop","nodeColour":4294068388,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":3,"value":176.0,},},
+                {"$GMRFlexPanel":"","%Name":"TEXTspinsLeftToUnlock","alignItems":2,"children":[
+                    {"$GMRInstance":"v4","%Name":"inst_1A9F6C3E","colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1A9F6C3E","objectId":{"name":"obj_DynamicText","path":"objects/obj_DynamicText/obj_DynamicText.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":8.0,"y":8.0,},
+                  ],"flexDirection":0,"height":{"unit":3,"value":16.0,},"justifyContent":1,"name":"TEXTspinsLeftToUnlock","nodeColour":4285788744,"positionRight":{"unit":2,"value":53.0,},"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":3,"value":16.0,},},
+                {"$GMRSpriteGraphic":"v1","%Name":"graphic_29506A29","animationSpeed":1.0,"colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps","stretchHeight":true,"stretchWidth":true,},"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_29506A29","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"spr_Panel","path":"sprites/spr_Panel/spr_Panel.yy",},"x":0.0,"y":0.0,},
+              ],"flexDirection":0,"height":{"unit":2,"value":60.0,},"justifyContent":0,"name":"Shop","nodeColour":4289939698,"paddingBottom":{"unit":1,"value":16.0,},"paddingLeft":{"unit":1,"value":16.0,},"paddingRight":{"unit":1,"value":16.0,},"paddingTop":{"unit":1,"value":16.0,},"positionLeft":{"unit":2,"value":5.0,},"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":2,"value":30.0,},},
+          ],"flexDirection":0,"gridX":32,"gridY":32,"justifyContent":1,"name":"Shop","nodeColour":4282970754,"resourceType":"GMRUILayer","resourceVersion":"2.0",},
+      ],"locked":false,"name":"Shop","nodeColour":4282970802,"resourceType":"GMRUIFolder","resourceVersion":"2.0","visible":true,},
     {"$GMRUILayer":"v1","%Name":"MainMenu","alignItems":2,"children":[
         {"$GMRFlexPanel":"","%Name":"MainMenu","alignItems":2,"children":[
             {"$GMRFlexPanel":"","%Name":"FlexPanel","alignItems":2,"children":[
@@ -14,7 +27,7 @@
               ],"flexDirection":0,"height":{"unit":3,"value":32.0,},"justifyContent":1,"name":"FlexPanel","nodeColour":4294070600,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":3,"value":32.0,},},
             {"$GMRSpriteGraphic":"v1","%Name":"graphic_3DD17E6A","animationSpeed":1.0,"colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps","stretchHeight":true,"stretchWidth":true,},"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_3DD17E6A","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"spr_Panel","path":"sprites/spr_Panel/spr_Panel.yy",},"x":0.0,"y":0.0,},
           ],"flexDirection":0,"height":{"unit":2,"value":32.0,},"justifyContent":1,"name":"MainMenu","nodeColour":4282937842,"positionTop":{"unit":2,"value":25.0,},"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":2,"value":42.0,},},
-      ],"flexDirection":0,"gridX":32,"gridY":32,"justifyContent":1,"name":"MainMenu","nodeColour":4288934472,"resourceType":"GMRUILayer","resourceVersion":"2.0","visible":false,},
+      ],"flexDirection":0,"gridX":32,"gridY":32,"justifyContent":1,"name":"MainMenu","nodeColour":4288934472,"resourceType":"GMRUILayer","resourceVersion":"2.0",},
   ],
   "locked":false,
   "name":"RoomUI",
