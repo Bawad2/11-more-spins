@@ -1,0 +1,33 @@
+{
+  "Version": "1.0",
+  "assets": [
+    {
+      "export": 2,
+      "name": "spr_ButtonBG"
+    },
+    {
+      "export": 2,
+      "name": "spr_Panel"
+    },
+    {
+      "export": 2,
+      "name": "spr_smolNumber"
+    },
+    {
+      "export": 2,
+      "name": "spr_SplashedText"
+    },
+    {
+      "export": 2,
+      "name": "spr_wheel"
+    },
+    {
+      "export": 2,
+      "name": "spr_WheelStopper"
+    },
+    {
+      "export": 2,
+      "name": "spr_WheelStopperReal"
+    }
+  ]
+}

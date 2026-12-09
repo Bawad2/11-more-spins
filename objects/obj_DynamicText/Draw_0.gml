@@ -4,7 +4,7 @@ draw_set_font(fnt_Pixel);
 
 if Text 
 {	
-	if TextChanged { layer_text_destroy(textWritten);; }
+	if TextChanged  { layer_text_destroy(textWritten); }
 	if TextChanged
 	{
 	draw_set_halign(fa_center);

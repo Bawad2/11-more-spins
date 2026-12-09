@@ -1,6 +1,6 @@
 {
   "$GMFont":"",
-  "%Name":"pnt_Pixel",
+  "%Name":"fnt_Pixel",
   "AntiAlias":1,
   "applyKerning":0,
   "ascender":16,
@@ -118,7 +118,7 @@
   "last":0,
   "lineHeight":16,
   "maintainGms1Font":false,
-  "name":"pnt_Pixel",
+  "name":"fnt_Pixel",
   "parent":{
     "name":"11 more spins",
     "path":"11 more spins.yyp",

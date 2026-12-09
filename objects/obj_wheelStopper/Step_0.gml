@@ -7,7 +7,7 @@ if spunThisFrame
  //Spawn the text
 
 
- if global.Spins < 11 { global.Spins += 1*global.SpinMult; global.SpunSoFar += 1*global.SpinMult  } 
+ if global.Spins < 11 { global.Spins += 1*global.SpinMult; global.SpunSoFar += 1*global.SpinMult; instance_create_layer( 457, 287, self.layer, obj_SmolText) } 
  else 
  { 
 	 global.Spins = 0; 

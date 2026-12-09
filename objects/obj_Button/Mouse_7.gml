@@ -8,6 +8,7 @@ switch (Button_ID)
 {
 	room = rm_Main;
 	layer_set_visible("MainMenu", false)
+	layer_set_visible("Shop", true)
 }
 		
 	break;

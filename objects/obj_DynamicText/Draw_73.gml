@@ -1,0 +1,1 @@
+if destroy { layer_text_destroy(textWritten); }
